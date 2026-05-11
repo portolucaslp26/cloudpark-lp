@@ -212,7 +212,7 @@ export default function HowItWorksSection() {
                 </div>
 
                 <div className="relative lg:pl-10">
-                  <span className="text-8xl font-extrabold text-foreground/5 absolute -left-2 -top-6 select-none font-mono">
+                  <span className="text-4xl font-extrabold text-foreground/5 absolute -left-2 -top-6 select-none font-mono">
                     {step.number}
                   </span>
 

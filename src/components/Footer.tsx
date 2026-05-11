@@ -63,7 +63,7 @@ export default function Footer() {
 
         {/* Row 2 */}
         <div className="border-t border-border pt-6 flex flex-col md:flex-row justify-between items-center gap-3 text-xs font-mono text-muted-foreground">
-          <p>© {year} CloudPark — Todos os direitos reservados</p>
+          <p>© {year} Lucas Porto — Todos os direitos reservados</p>
           <div className="flex items-center gap-6">
             <Link href="#" className="hover:text-foreground transition-colors">Privacidade</Link>
             <Link href="#" className="hover:text-foreground transition-colors">Termos</Link>
